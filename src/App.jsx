@@ -1,4 +1,4 @@
-import ElhedefWebsite from './elhedef'
+import ElhedefWebsite from './Elhedef'
 
 function App() {
   return <ElhedefWebsite />
